@@ -158,12 +158,6 @@ nav:
   include list.html
   data="members"
   component="portrait"
-  filters="role: phamhungcuong"
-%}
-{%
-  include list.html
-  data="members"
-  component="portrait"
   filters="role: phanhoangbach"
 %}
 {%
