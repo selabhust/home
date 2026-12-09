@@ -220,6 +220,72 @@ nav:
   component="portrait"
   filters="role: phanbaongoc"
 %}
+{%
+  include list.html
+  data="members"
+  component="portrait"
+  filters="role: trannguyenhai"
+%}
+{%
+  include list.html
+  data="members"
+  component="portrait"
+  filters="role: nguyenducduy"
+%}
+{%
+  include list.html
+  data="members"
+  component="portrait"
+  filters="role: tranvulehoang"
+%}
+{%
+  include list.html
+  data="members"
+  component="portrait"
+  filters="role: nguyenlongvu"
+%}
+{%
+  include list.html
+  data="members"
+  component="portrait"
+  filters="role: nguyengiahuy"
+%}
+{%
+  include list.html
+  data="members"
+  component="portrait"
+  filters="role: luungocdang"
+%}
+{%
+  include list.html
+  data="members"
+  component="portrait"
+  filters="role: luongtrung"
+%}
+{%
+  include list.html
+  data="members"
+  component="portrait"
+  filters="role: nguyentrankhangvu"
+%}
+{%
+  include list.html
+  data="members"
+  component="portrait"
+  filters="role: nguyentienminh"
+%}
+{%
+  include list.html
+  data="members"
+  component="portrait"
+  filters="role: ngominhhoangduong"
+%}
+{%
+  include list.html
+  data="members"
+  component="portrait"
+  filters="role: hoangkimkhanh"
+%}
 {:.center}
 
 # <i class="fas fa-users"></i> Cựu thành viên    
