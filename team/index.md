@@ -286,6 +286,12 @@ nav:
   component="portrait"
   filters="role: hoangkimkhanh"
 %}
+{%
+  include list.html
+  data="members"
+  component="portrait"
+  filters="role: nguyenquanghien"
+%}
 {:.center}
 
 # <i class="fas fa-users"></i> Cựu thành viên    
