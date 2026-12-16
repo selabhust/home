@@ -1,7 +1,7 @@
 ---
 name: Nguyễn Quang Hiển
-image: images/NguyenDanhTri.jpg
-description: Điện-K67
+image: images/NguyenQuangHien.jpg
+description: Điện-K70
 role: nguyenquanghien
 aliases:
 
