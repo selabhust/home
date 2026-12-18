@@ -21,14 +21,12 @@ Xin chào các bạn đã ghé thăm website của Smart Energy Lab, Đại họ
 Chủ nhiệm Lab: PGS. TS. Nguyễn Quốc Minh <br>
 
 Quá trình đào tạo <br>
-- Tiến sĩ, chuyên ngành kỹ thuật điện, The University of Texas at Arlington, Texas, USA, 2016 <br>
-- Thạc sĩ, chuyên ngành kỹ thuật điện, Đại học Bách Khoa Hà Nội, 2009 <br>
-- Kỹ sư, chuyên ngành hệ thống điện, Đại học Bách Khoa Hà Nội, 2007 <br>
+- Tiến sĩ, ngành kỹ thuật điện, The University of Texas at Arlington, Texas, USA, 2016 <br>
+- Kỹ sư, ngành hệ thống điện, Đại học Bách Khoa Hà Nội, 2007 <br>
 
 Các môn học giảng dạy <br>
 - Rơle bảo vệ trong hệ thống điện <br>
 - Tự động hóa hệ thống điện <br>
-- Nhập môn ngành điện <br>
 - Kỹ năng viết và thuyết trình tiếng Anh <br>
 
 Quyền lợi khi tham gia lab <br>
